@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Animated modern landing page built around a dynamic soda carousel hero." />
+  <title>Frizz — Animated Soda Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Frizz home">
+        <span class="brand-mark">F</span>
+        <span>Frizz</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="site-nav">
+        <a href="#flavors">Flavors</a>
+        <a href="#soda-lab">Soda Lab</a>
+        <a href="#signature">Signature</a>
+        <a href="#story">Story</a>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#shop">Order Now</a>
+    </header>
+
+    <main>
+      <section class="hero carousel" aria-label="Featured soda flavors">
+        <div class="hero-copy">
+          <span class="eyebrow">Fresh fruit soda</span>
+          <h1>Fizz that feels alive.</h1>
+          <p>Bright, sparkling drinks crafted with juicy fruit character, bold color, and a refreshing modern finish.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#shop">Explore flavors</a>
+            <a class="btn ghost" href="#story">Our process</a>
+          </div>
+          <div class="hero-stats" aria-label="Product highlights">
+            <div><strong>3</strong><span>Signature blends</span></div>
+            <div><strong>0%</strong><span>Artificial color</span></div>
+            <div><strong>24h</strong><span>Cold infused</span></div>
+          </div>
+        </div>
+
+        <div class="list" aria-live="polite">
+          <article class="item active" data-name="Strawberry" data-tagline="Sweet berry sparkle" data-index="0" style="--background:#EA3D41; --accent:#ffbec0;">
+            <div class="slide-content">
+              <span>Sweet berry sparkle</span>
+              <h2>Strawberry</h2>
+            </div>
+            <img src="img/fruit_strawberry.png" class="fruit" alt="Fresh strawberries floating around a soda can" />
+          </article>
+          <article class="item" data-name="Avocado" data-tagline="Creamy green chill" data-index="1" style="--background:#2D5643; --accent:#bde7cc;">
+            <div class="slide-content">
+              <span>Creamy green chill</span>
+              <h2>Avocado</h2>
+            </div>
+            <img src="img/fruit_avocado.png" class="fruit" alt="Fresh avocado pieces floating around a soda can" />
+          </article>
+          <article class="item" data-name="Orange" data-tagline="Citrus sunset pop" data-index="2" style="--background:#E7A043; --accent:#ffe0a6;">
+            <div class="slide-content">
+              <span>Citrus sunset pop</span>
+              <h2>Orange</h2>
+            </div>
+            <img src="img/fruit_orange.png" class="fruit" alt="Fresh orange pieces floating around a soda can" />
+          </article>
+        </div>
+
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="leaves" aria-hidden="true"></div>
+        <div class="mockup" aria-hidden="true"></div>
+        <div class="shadow" aria-hidden="true"></div>
+
+        <div class="slider-panel">
+          <div>
+            <span class="panel-label">Currently pouring</span>
+            <strong id="currentFlavor">Strawberry</strong>
+          </div>
+          <div class="arrow" aria-label="Slider controls">
+            <button id="prev" type="button" aria-label="Previous flavor">‹</button>
+            <button id="next" type="button" aria-label="Next flavor">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section flavors" id="flavors">
+        <div class="section-heading">
+          <span class="eyebrow">Flavor lineup</span>
+          <h2>Made for moments that need more color.</h2>
+          <p>Pick a refreshing blend, serve it ice cold, and let the bubbles do the rest.</p>
+        </div>
+        <div class="cards">
+          <article class="flavor-card">
+            <span class="card-icon strawberry"></span>
+            <h3>Strawberry Rush</h3>
+            <p>A bright berry profile with soft sweetness and a clean sparkling finish.</p>
+          </article>
+          <article class="flavor-card">
+            <span class="card-icon avocado"></span>
+            <h3>Avocado Chill</h3>
+            <p>Smooth, mellow, and surprisingly refreshing with a gentle creamy note.</p>
+          </article>
+          <article class="flavor-card">
+            <span class="card-icon orange"></span>
+            <h3>Orange Glow</h3>
+            <p>Zesty citrus energy with a sunny aroma and crisp bubbly bite.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="marquee-band" aria-label="Soda highlights">
+        <div class="marquee-track">
+          <span>ICE COLD</span><span>FRUIT FIZZ</span><span>LOW SUGAR</span><span>BOLD COLOR</span><span>PREMIUM CAN</span>
+          <span>ICE COLD</span><span>FRUIT FIZZ</span><span>LOW SUGAR</span><span>BOLD COLOR</span><span>PREMIUM CAN</span>
+        </div>
+      </section>
+
+      <section class="soda-lab section" id="soda-lab">
+        <div class="section-heading compact reveal gsap-fade">
+          <span class="eyebrow">Soda Lab</span>
+          <h2>From fruit notes to a can that feels collectible.</h2>
+          <p>A modern product section with layered images, glass cards, and GSAP motion for a premium beverage brand feel.</p>
+        </div>
+        <div class="lab-grid">
+          <article class="lab-card lab-dark gsap-card">
+            <span>01</span>
+            <h3>Real fruit character</h3>
+            <p>Each flavor is built around a clear fruit identity, balanced sweetness, and a crisp sparkling finish.</p>
+          </article>
+          <div class="lab-visual gsap-can-stage" aria-hidden="true">
+            <img src="img/fruit_strawberry.png" alt="" class="lab-fruit fruit-one" />
+            <img src="img/mockup.png" alt="Soda can mockup" class="lab-can" />
+            <img src="img/fruit_orange.png" alt="" class="lab-fruit fruit-two" />
+            <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+          </div>
+          <article class="lab-card gsap-card">
+            <span>02</span>
+            <h3>Cold sparkle profile</h3>
+            <p>Sharp bubbles, soft aroma, and a smooth finish make the drink feel fresh from first sip to last.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="signature-showcase" id="signature">
+        <div class="signature-copy gsap-fade">
+          <span class="eyebrow">Signature collection</span>
+          <h2>Three moods. One premium soda system.</h2>
+          <p>Use this section for product launches, campaign storytelling, or a brand pitch. The can image stays central while fruit elements move with scroll.</p>
+          <a class="btn primary" href="#shop">View launch box</a>
+        </div>
+        <div class="signature-stack" aria-label="Signature soda flavors">
+          <article class="signature-card red gsap-stack-card">
+            <img src="img/fruit_strawberry.png" alt="Strawberry soda flavor" />
+            <div><strong>Strawberry Rush</strong><span>Sweet berry sparkle</span></div>
+          </article>
+          <article class="signature-card green gsap-stack-card">
+            <img src="img/fruit_avocado.png" alt="Avocado soda flavor" />
+            <div><strong>Avocado Chill</strong><span>Fresh creamy fizz</span></div>
+          </article>
+          <article class="signature-card orange gsap-stack-card">
+            <img src="img/fruit_orange.png" alt="Orange soda flavor" />
+            <div><strong>Orange Glow</strong><span>Citrus sunset pop</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="premium-shop section" id="premium-shop">
+        <div class="section-heading compact gsap-fade">
+          <span class="eyebrow">Shop-ready layout</span>
+          <h2>Premium product cards with animated soda visuals.</h2>
+          <p>Clean ecommerce-style cards help the website look professional, not just like a demo.</p>
+        </div>
+        <div class="premium-grid">
+          <article class="premium-card gsap-product-card">
+            <div class="premium-image red-bg"><img src="img/fruit_strawberry.png" alt="Strawberry soda visual" /></div>
+            <span class="product-badge">Best seller</span>
+            <h3>Strawberry Rush</h3>
+            <p>Berry-forward, chilled, bright, and smooth.</p>
+            <div class="product-meta"><strong>$18</strong><a href="mailto:orders@example.com">Order</a></div>
+          </article>
+          <article class="premium-card gsap-product-card">
+            <div class="premium-image green-bg"><img src="img/fruit_avocado.png" alt="Avocado soda visual" /></div>
+            <span class="product-badge">New taste</span>
+            <h3>Avocado Chill</h3>
+            <p>Soft green flavor with a refreshing finish.</p>
+            <div class="product-meta"><strong>$18</strong><a href="mailto:orders@example.com">Order</a></div>
+          </article>
+          <article class="premium-card gsap-product-card">
+            <div class="premium-image orange-bg"><img src="img/fruit_orange.png" alt="Orange soda visual" /></div>
+            <span class="product-badge">Citrus pop</span>
+            <h3>Orange Glow</h3>
+            <p>Sunny citrus bubbles with a clean bite.</p>
+            <div class="product-meta"><strong>$18</strong><a href="mailto:orders@example.com">Order</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-panel">
+        <div class="experience-copy gsap-fade">
+          <span class="eyebrow">Brand experience</span>
+          <h2>More than soda — a visual refreshment moment.</h2>
+          <p>Large imagery, floating ingredients, glass panels, and GSAP scroll motion create a premium drink-campaign look.</p>
+        </div>
+        <div class="experience-metrics">
+          <div class="metric-card gsap-card"><strong>12</strong><span>Cans per launch box</span></div>
+          <div class="metric-card gsap-card"><strong>3</strong><span>Signature fruit blends</span></div>
+          <div class="metric-card gsap-card"><strong>24h</strong><span>Cold infused flavor</span></div>
+        </div>
+      </section>
+
+      <section class="split-section" id="story">
+        <div class="story-card">
+          <span class="eyebrow">Our story</span>
+          <h2>Designed like a drink, animated like a brand.</h2>
+          <p>This landing page keeps your uploaded carousel as the centerpiece, then adds a premium product-story layout around it for campaigns, product launches, or portfolio demos.</p>
+        </div>
+        <div class="feature-list">
+          <div><strong>01</strong><span>Smooth auto-play carousel with manual controls.</span></div>
+          <div><strong>02</strong><span>Responsive header, mobile menu, and adaptive hero layout.</span></div>
+          <div><strong>03</strong><span>Animated cards, glowing gradients, and modern CTA sections.</span></div>
+        </div>
+      </section>
+
+      <section class="shop-banner" id="shop">
+        <div>
+          <span class="eyebrow">Limited launch pack</span>
+          <h2>Build your first box of fresh fizz.</h2>
+          <p>Mix Strawberry, Avocado, and Orange in one colorful tasting set.</p>
+        </div>
+        <a class="btn primary dark" href="mailto:orders@example.com">Start order</a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p>© 2026 Frizz. Animated hero website concept.</p>
+      <div>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
